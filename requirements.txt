@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+python-dateutil
+plotly
+transformers
+torch
+sentencepiece
+safetensors
